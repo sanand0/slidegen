@@ -1,10 +1,10 @@
 # slideforge
 
+Generates slides as HTML from JSON schema - a simple, flexible slide deck generator.
+
 [![npm version](https://img.shields.io/npm/v/slideforge.svg)](https://www.npmjs.com/package/slideforge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/slideforge)](https://bundlephobia.com/package/slideforge)
-
-Generates slides as HTML from JSON schema - a simple, flexible slide deck generator.
 
 ## Installation
 
